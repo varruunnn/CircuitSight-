@@ -1,0 +1,35 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: circuitsight-backend
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:////app/data_db/circuitsight.db
+      STORAGE_DIR: /app/storage
+      MODELS_DIR: /app/models
+      ACTIVE_MODEL_NAME: ref_aware_best.pt
+      INFERENCE_DEVICE: cpu
+      MAX_UPLOAD_MB: "10"
+    volumes:
+      - cs_storage:/app/storage
+      - cs_db:/app/data_db
+      - ./models:/app/models:ro
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: circuitsight-frontend
+    ports:
+      - "8501:8501"
+    environment:
+      API_BASE_URL: http://backend:8000
+    depends_on:
+      - backend
+
+volumes:
+  cs_storage:
+  cs_db:

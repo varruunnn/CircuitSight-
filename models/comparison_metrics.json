@@ -1,0 +1,247 @@
+{
+  "base_weights": "yolo11n.pt",
+  "epochs": 40,
+  "imgsz": 640,
+  "model_size_mb": {
+    "exp_b_single": 5.25,
+    "exp_c_ref_aware": 5.25
+  },
+  "exp_b_single": {
+    "test_all": {
+      "precision": 0.9529,
+      "recall": 0.9386,
+      "f1": 0.9457,
+      "map50": 0.9668,
+      "map50_95": 0.7125,
+      "speed_ms": {
+        "preprocess": 1.47,
+        "inference": 3.99,
+        "loss": 0.0,
+        "postprocess": 1.25
+      },
+      "per_class": {
+        "open": {
+          "ap50": 0.9724,
+          "ap50_95": 0.6476
+        },
+        "short": {
+          "ap50": 0.91,
+          "ap50_95": 0.6005
+        },
+        "mousebite": {
+          "ap50": 0.9814,
+          "ap50_95": 0.6961
+        },
+        "spur": {
+          "ap50": 0.9674,
+          "ap50_95": 0.6797
+        },
+        "copper": {
+          "ap50": 0.9829,
+          "ap50_95": 0.8493
+        },
+        "pin-hole": {
+          "ap50": 0.9864,
+          "ap50_95": 0.8015
+        }
+      }
+    },
+    "test_seen": {
+      "precision": 0.9541,
+      "recall": 0.9253,
+      "f1": 0.9395,
+      "map50": 0.965,
+      "map50_95": 0.7219,
+      "speed_ms": {
+        "preprocess": 1.91,
+        "inference": 3.88,
+        "loss": 0.0,
+        "postprocess": 1.41
+      },
+      "per_class": {
+        "open": {
+          "ap50": 0.9831,
+          "ap50_95": 0.6899
+        },
+        "short": {
+          "ap50": 0.9468,
+          "ap50_95": 0.6246
+        },
+        "mousebite": {
+          "ap50": 0.9653,
+          "ap50_95": 0.7027
+        },
+        "spur": {
+          "ap50": 0.9432,
+          "ap50_95": 0.6795
+        },
+        "copper": {
+          "ap50": 0.9686,
+          "ap50_95": 0.8435
+        },
+        "pin-hole": {
+          "ap50": 0.9831,
+          "ap50_95": 0.7913
+        }
+      }
+    },
+    "test_unseen": {
+      "precision": 0.9531,
+      "recall": 0.9475,
+      "f1": 0.9503,
+      "map50": 0.9709,
+      "map50_95": 0.7115,
+      "speed_ms": {
+        "preprocess": 1.28,
+        "inference": 3.64,
+        "loss": 0.0,
+        "postprocess": 1.13
+      },
+      "per_class": {
+        "open": {
+          "ap50": 0.9715,
+          "ap50_95": 0.6302
+        },
+        "short": {
+          "ap50": 0.8933,
+          "ap50_95": 0.5916
+        },
+        "mousebite": {
+          "ap50": 0.9894,
+          "ap50_95": 0.6948
+        },
+        "spur": {
+          "ap50": 0.9841,
+          "ap50_95": 0.6843
+        },
+        "copper": {
+          "ap50": 0.993,
+          "ap50_95": 0.856
+        },
+        "pin-hole": {
+          "ap50": 0.9939,
+          "ap50_95": 0.8119
+        }
+      }
+    }
+  },
+  "exp_c_ref_aware": {
+    "test_all": {
+      "precision": 0.9777,
+      "recall": 0.9791,
+      "f1": 0.9784,
+      "map50": 0.9829,
+      "map50_95": 0.7042,
+      "speed_ms": {
+        "preprocess": 2.05,
+        "inference": 3.82,
+        "loss": 0.0,
+        "postprocess": 1.53
+      },
+      "per_class": {
+        "open": {
+          "ap50": 0.9829,
+          "ap50_95": 0.6327
+        },
+        "short": {
+          "ap50": 0.9699,
+          "ap50_95": 0.6291
+        },
+        "mousebite": {
+          "ap50": 0.9825,
+          "ap50_95": 0.689
+        },
+        "spur": {
+          "ap50": 0.9862,
+          "ap50_95": 0.6837
+        },
+        "copper": {
+          "ap50": 0.9891,
+          "ap50_95": 0.8072
+        },
+        "pin-hole": {
+          "ap50": 0.9867,
+          "ap50_95": 0.7836
+        }
+      }
+    },
+    "test_seen": {
+      "precision": 0.9684,
+      "recall": 0.9726,
+      "f1": 0.9705,
+      "map50": 0.9839,
+      "map50_95": 0.7269,
+      "speed_ms": {
+        "preprocess": 1.86,
+        "inference": 4.42,
+        "loss": 0.0,
+        "postprocess": 1.57
+      },
+      "per_class": {
+        "open": {
+          "ap50": 0.9746,
+          "ap50_95": 0.6718
+        },
+        "short": {
+          "ap50": 0.9963,
+          "ap50_95": 0.6523
+        },
+        "mousebite": {
+          "ap50": 0.9754,
+          "ap50_95": 0.7133
+        },
+        "spur": {
+          "ap50": 0.983,
+          "ap50_95": 0.7078
+        },
+        "copper": {
+          "ap50": 0.9779,
+          "ap50_95": 0.8104
+        },
+        "pin-hole": {
+          "ap50": 0.9961,
+          "ap50_95": 0.8057
+        }
+      }
+    },
+    "test_unseen": {
+      "precision": 0.9814,
+      "recall": 0.9849,
+      "f1": 0.9831,
+      "map50": 0.9873,
+      "map50_95": 0.6974,
+      "speed_ms": {
+        "preprocess": 1.91,
+        "inference": 3.79,
+        "loss": 0.0,
+        "postprocess": 1.57
+      },
+      "per_class": {
+        "open": {
+          "ap50": 0.9884,
+          "ap50_95": 0.6172
+        },
+        "short": {
+          "ap50": 0.9641,
+          "ap50_95": 0.6213
+        },
+        "mousebite": {
+          "ap50": 0.9885,
+          "ap50_95": 0.6814
+        },
+        "spur": {
+          "ap50": 0.9967,
+          "ap50_95": 0.6776
+        },
+        "copper": {
+          "ap50": 0.9988,
+          "ap50_95": 0.8082
+        },
+        "pin-hole": {
+          "ap50": 0.9872,
+          "ap50_95": 0.7789
+        }
+      }
+    }
+  }
+}

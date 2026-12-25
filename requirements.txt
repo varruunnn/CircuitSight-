@@ -1,0 +1,25 @@
+# Core Backend & API
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+python-multipart>=0.0.12,<1.0.0
+pydantic>=2.9.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+sqlalchemy>=2.0.35,<3.0.0
+
+# ML & Computer Vision (CPU inference locally)
+numpy>=1.26.0,<3.0.0
+opencv-python-headless>=4.10.0,<5.0.0
+pillow>=10.4.0,<13.0.0
+ultralytics>=8.3.0,<9.0.0
+
+# PDF Reports
+reportlab>=4.2.0,<5.0.0
+
+# Frontend (Streamlit - pure Python)
+streamlit>=1.39.0,<2.0.0
+plotly>=5.24.0,<7.0.0
+requests>=2.32.0,<3.0.0
+
+# Testing
+pytest>=8.3.0,<9.0.0
+httpx>=0.27.0,<1.0.0

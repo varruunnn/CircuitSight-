@@ -1,0 +1,37 @@
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables & secrets
+.env
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Datasets (re-download via DeepPCB repo, do not commit)
+data/
+
+# Uploaded & generated inspection artifacts
+storage/
+
+# Trained model weights (keep only small config/metrics JSON in git)
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# Jupyter / Colab temp checkpoints
+.ipynb_checkpoints/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

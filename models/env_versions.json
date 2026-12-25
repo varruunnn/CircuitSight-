@@ -1,0 +1,9 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "cuda_available": true,
+  "gpu_name": "Tesla T4",
+  "ultralytics": "8.4.251",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6"
+}
