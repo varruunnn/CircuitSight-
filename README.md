@@ -75,9 +75,6 @@ docker compose up --build
 pytest -v
 ```
 
-## Known Limitations & Licensing
 
-- **Domain gap:** Trained on binarized linear-scan CCD bare PCB images from DeepPCB — not validated on RGB camera photos with solder mask, silkscreen, shadows, or glare.
-- **Data leakage discovery:** All 7 `trainval` board groups overlap with `test.txt` (`168` pairs = `33.6%`); we explicitly report the `332` pairs from 4 strictly unseen groups (`group12000`, `group12100`, `group12300`, `group90100`).
-- **Low-contrast edge case:** 4 sparse `trainval` tiles triggered `NCC < 0.70` (min `0.0`).
-- **Licenses:** DeepPCB is **MIT**. Ultralytics YOLO is **AGPL-3.0** (code and trained weights); commercial closed-source deployments should swap to an Apache 2.0 detector (e.g., YOLOX or RT-DETRv2).
+
+
